@@ -18,7 +18,8 @@
         <h2>Sensor Data</h2>
         <div class="data">
             <div><span class="label">Temperature:</span> <%= temperature %> °C</div>
-            <div><span class="label">moisture:</span> <%= moisture %> %</div>
+            <div><span class="label">Moisture:</span> <%= moisture %> %</div>
+            <div><span class="label">Pump Status:</span> <%= status %></div>
         </div>
         <div class="buttons">
             <form action="/pump/on" method="POST">
@@ -27,6 +28,7 @@
             <form action="/pump/off" method="POST">
                 <button type="submit" class="off">Turn Pump OFF</button>
             </form>
+           
         </div>
     </div>
 </body>

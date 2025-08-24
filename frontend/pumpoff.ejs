@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pump Status</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 80px;
+        }
+        .status {
+            font-size: 2em;
+            color: green;
+            margin-bottom: 30px;
+        }
+        .home-btn {
+            padding: 12px 28px;
+            font-size: 1em;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .home-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="status">Pump is OFF</div>
+    <form action="/home" method="get">
+        <button type="submit" class="home-btn">Go to Home</button>
+    </form>
+</body>
+</html>
