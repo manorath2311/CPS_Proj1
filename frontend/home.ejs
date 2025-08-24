@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home - Temperature & Humidity</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .container { max-width: 400px; margin: auto; padding: 20px; border: 1px solid #ccc; border-radius: 8px; }
+        .data { margin-bottom: 20px; }
+        .label { font-weight: bold; }
+        .buttons { display: flex; gap: 10px; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        .on { background-color: #4CAF50; color: white; border: none; }
+        .off { background-color: #f44336; color: white; border: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Sensor Data</h2>
+        <div class="data">
+            <div><span class="label">Temperature:</span> <%= temperature %> °C</div>
+            <div><span class="label">moisture:</span> <%= moisture %> %</div>
+        </div>
+        <div class="buttons">
+            <form action="/pump/on" method="POST">
+                <button type="submit" class="on">Turn Pump ON</button>
+            </form>
+            <form action="/pump/off" method="POST">
+                <button type="submit" class="off">Turn Pump OFF</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
